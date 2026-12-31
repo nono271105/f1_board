@@ -1,5 +1,7 @@
 # F1 Board
 
+> **Disponibilité des données :** À la suite de changements apportés par Formula 1, la plupart des fonctionnalités de FastF1 nécessitent désormais un abonnement F1 TV Access ou supérieur. La prise en charge de l’authentification a été ajoutée dans FastF1 3.9.0. Certaines fonctionnalités de F1 Board peuvent donc ne plus fonctionner sans la version de FastF1 et l’accès requis.
+
 Application de bureau pour explorer les données Formule 1 (2018 à aujourd'hui) : temps au tour, positions, stratégies pneus, rythme des écuries, télémétrie, écarts.
 
 ## Lancer
@@ -40,7 +42,6 @@ plots.py      les 7 analyses (pyqtgraph)
 data.py       accès FastF1 et normalisation (aucune dépendance à Qt)
 theme.py      palette, police, feuille de style
 tests/        données synthétiques et test de fumée
-assets/fonts  Titillium Web (licence SIL OFL)
 ```
 
 ## Tests
